@@ -1,0 +1,28 @@
+# Run artifacts
+out/
+dist/
+build/
+target/
+coverage/
+.cache/
+.output/
+.vite/
+.webpack/
+
+# make.fun usage logs and transcript bundles
+muse-usage*.jsonl
+usage*.jsonl
+transcripts.tar.gz
+transcripts/
+*.transcript.jsonl
+bundle*.tar.gz
+muse.db
+
+# Secrets and local state
+.env
+.env.*
+!.env.example
+*.key
+node_modules/
+*.log
+.DS_Store
